@@ -9,6 +9,7 @@ For fully working color option add in your Azure or Heroku app settings: `BG_TAR
 ## Option
 ### Delay
 **Values:**  1 sec, 2 sec, 3 sec, 4 sec, 5 sec, 6 sec, 7 sec, 8 sec, 9 sec, 10 sec **Default:** 3 sec
+* Delay for reading of glucose values
 ### Sound 
 **Values:** On and Off **Default:** Off
 * If the option is on then the notification sound (if possible) is activated
